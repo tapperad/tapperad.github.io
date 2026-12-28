@@ -1,6 +1,138 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en-GB">
 <head>
-<script language="javascript"><!--
-location.replace("http://www.hep.ph.ic.ac.uk/~tapper/")
-//-->
-</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Alexander Tapper</title>
+  <meta name="description" content="Alexander Tapper, Professor of Physics at Imperial College London.">
+  <link rel="stylesheet" href="assets/pico.min.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
 </head>
+<body>
+
+<header class="site-nav">
+  <nav class="container" aria-label="Main">
+    <a class="brand" href="#home">Alexander Tapper</a>
+    <div>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<!-- The photo stays still behind the page; each "window" is a gap that shows it. -->
+<div class="backdrop">
+  <img src="201906-204_11.jpg" width="1440" height="960" alt="Looking up through the open CMS detector, with its cabling, green support structure and yellow crane">
+</div>
+
+<div class="window" id="home"></div>
+
+<main>
+  <section id="about" class="container about">
+    <img src="https://www.imperial.ac.uk/ImageCropToolT4/imageTool/uploaded-images/20231017-tapper-alexander-1192_1708527166116_x1.jpg" alt="Alexander Tapper">
+    <div>
+      <h1>Alexander Tapper</h1>
+      <p class="role">Professor of Physics<br>Imperial College London</p>
+      <ul>
+        <li><a href="http://www.imperial.ac.uk/people/a.tapper">Departmental web page</a></li>
+        <li><a href="http://www.imperial.ac.uk/high-energy-physics">Particle Physics group</a></li>
+        <li><a href="http://inspirehep.net/record/1029793">INSPIRE profile</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="window"></div>
+
+  <section id="research" class="container tabbed">
+    <h2>Research</h2>
+    <nav class="tabs" aria-label="Research">
+      <a href="#cms">CMS</a>
+      <a href="#dune">DUNE</a>
+      <a href="#zeus">ZEUS</a>
+      <a href="#hera">HERA</a>
+      <a href="#fastml">Fast ML</a>
+      <a href="#pubs">Publications</a>
+      <a href="#conf">Conferences</a>
+    </nav>
+    <div class="panels">
+      <article id="cms" class="prose">
+{% include cms.html %}
+      </article>
+      <article id="dune" class="prose">
+{% include dune.html %}
+      </article>
+      <article id="zeus" class="prose">
+{% include zeus.html %}
+      </article>
+      <article id="hera" class="prose">
+{% include hera.html %}
+      </article>
+      <article id="fastml" class="prose">
+{% include fastml.html %}
+      </article>
+      <article id="pubs" class="prose">
+{% include pubs.html %}
+      </article>
+      <article id="conf" class="prose">
+{% include conf.html %}
+      </article>
+    </div>
+  </section>
+
+  <div class="window"></div>
+
+  <section id="teaching" class="container tabbed">
+    <h2>Teaching</h2>
+    <nav class="tabs" aria-label="Teaching">
+      <a href="#ug">Undergraduate</a>
+      <a href="#pg">Postgraduate</a>
+      <a href="#phds">Students</a>
+    </nav>
+    <div class="panels">
+      <article id="ug" class="prose">
+{% include ug.html %}
+      </article>
+      <article id="pg" class="prose">
+{% include pg.html %}
+      </article>
+      <article id="phds" class="prose">
+{% include phds.html %}
+      </article>
+    </div>
+  </section>
+
+  <div class="window"></div>
+
+  <section id="contact" class="container contact">
+    <h2>Contact</h2>
+    <div class="places">
+      <div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.752928279969!2d-0.18136432003893496!3d51.49940131920906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876055b81f19133%3A0xd04e1ad92205e646!2sBlackett+Laboratory!5e0!3m2!1sen!2sch!4v1566577515613!5m2!1sen!2sch" title="Map: Imperial College London" loading="lazy" allowfullscreen></iframe>
+        <h3>Imperial College London</h3>
+        <dl>
+          <dt>Office</dt><dd>Blackett Laboratory 508</dd>
+          <dt>Phone</dt><dd><a href="tel:+442075947760">+44 20 7594 7760</a> (<a href="https://www.imperial.ac.uk/collegedirectory/">directory</a>)</dd>
+          <dt>Email</dt><dd><a href="mailto:a.tapper@imperial.ac.uk">a.tapper@imperial.ac.uk</a></dd>
+        </dl>
+      </div>
+      <div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2759.960511162863!2d6.051425279801681!3d46.231129990064424!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478c62e3330f3b0f%3A0xa8b7b740f7bdccab!2sCERN%20Building%20510%2C%201217%20Meyrin!5e0!3m2!1sen!2sch!4v1601385613621!5m2!1sen!2sch" title="Map: CERN Geneva" loading="lazy" allowfullscreen></iframe>
+        <h3>CERN Geneva</h3>
+        <dl>
+          <dt>Office</dt><dd>Bat. 510/1-017</dd>
+          <dt>Phone</dt><dd><a href="tel:+41227677536">+41 22 76 77536</a> (<a href="http://directory.web.cern.ch">directory</a>)</dd>
+          <dt>Email</dt><dd><a href="mailto:alex.tapper@cern.ch">alex.tapper@cern.ch</a></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+</body>
+</html>

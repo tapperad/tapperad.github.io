@@ -1,0 +1,4 @@
+# GitHub Pages builds this site with Jekyll, which assembles index.html
+# from the files in _includes/. No theme or plugins are needed.
+exclude:
+  - README.md
