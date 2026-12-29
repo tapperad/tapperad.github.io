@@ -63,7 +63,7 @@ h1, h2, h3 { letter-spacing: -.025em; font-weight: 700; }
 /* Fixed photo that the panels scroll over. The .window heights set how much of it shows between them. */
 .backdrop { position: fixed; inset: 0 0 auto; height: 100vh; height: 100lvh; z-index: -1; }
 .backdrop img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.window { height: 38vh; }
+.window { height: 100vh; }
 #home { height: 62vh; }
 body > main:has(> .window) { padding: 0; }
 
